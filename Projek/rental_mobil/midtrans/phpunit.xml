@@ -23,7 +23,7 @@
         </testsuite>
     </testsuites>
     <php>
-        <env name="SERVER_KEY" value="SB-Mid-server-GwUP_WGbJPXsDzsNEBRs8nggak"/>
-        <env name="CLIENT_KEY" value="SB-Mid-client-61XuGAwQ8Bj8LxAA"/>
+        <env name="SERVER_KEY" value="SB-Mid-server-"/>
+        <env name="CLIENT_KEY" value="SB-Mid-client-"/>
     </php>
 </phpunit>

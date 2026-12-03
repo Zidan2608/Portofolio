@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>Fahru Zidan — Software &amp; Mobile Developer</title>
+    <meta name="description"
+        content="Portofolio Fahru Zidan, Software & Mobile Developer berbasis di Bogor, Indonesia. Spesialisasi dalam Flutter, Dart, PHP, MySQL, JavaScript, dan TensorFlow Lite.">
+    <meta name="keywords"
+        content="Fahru Zidan, software developer, mobile developer, Flutter, PHP, MySQL, TensorFlow Lite, Bogor, Indonesia, portfolio">
+    <meta name="author" content="Fahru Zidan">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Fahru Zidan — Software &amp; Mobile Developer">
+    <meta property="og:description"
+        content="Software & Mobile Developer berbasis di Bogor, Indonesia. Membangun aplikasi web dan mobile yang fungsional, skalabel, dan berfokus pada pengguna.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0f'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='28' fill='%237c6af7'%3EFZ%3C/text%3E%3C/svg%3E">
+
+    <!-- Apply saved theme early to prevent flash -->
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('theme') || 'dark';
+                document.documentElement.setAttribute('data-theme', saved);
+            } catch (e) {}
+        })();
+    </script>
+
+
+    <!-- Fonts with preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Cursor - hidden on touch devices -->
+    <div class="cursor" id="cursor" aria-hidden="true"></div>
+    <div class="cursor-trail" id="cursorTrail" aria-hidden="true"></div>
+    <script>
+        // Hide cursor on touch devices
+        if ('ontouchstart' in window || navigator.maxTouchPoints > 0) {
+            document.body.classList.add('no-cursor');
+        }
+    </script>
+
+    <!-- Ambient Orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <!-- NAV -->
+    <nav>
+        <a href="#" class="nav-logo">Fahru Zidan<span style="color:var(--accent)">.</span>dev</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false"
+            aria-controls="navLinks">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="nav-cta">Hire Me →</a>
+    </nav>
+
+    <main>
+
+        <!-- HERO -->
+        <section id="hero">
+            <div class="hero-inner">
+                <div class="hero-tag fade-up">Available for work</div>
+                <h1 class="hero-title fade-up fade-up-delay-1">
+                    <span class="title-line-1">I Build</span>
+                    <span class="title-line-2">Future</span>
+                </h1>
+                <p class="hero-desc fade-up fade-up-delay-2">
+                    Software &amp; Mobile Developer dengan passion membangun produk yang fungsional, skalabel, dan
+                    menyenangkan digunakan. Dari backend yang kokoh hingga antarmuka yang bersih.
+                </p>
+                <div class="hero-actions fade-up fade-up-delay-3">
+                    <a href="#projects" class="btn-primary">Lihat Proyek</a>
+                    <a href="#contact" class="btn-secondary">Hubungi Saya</a>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- STATS -->
+        <div class="stats-bar">
+            <div class="stat fade-up">
+                <span class="stat-num">3+</span>
+                <span class="stat-label">Tahun Pengalaman</span>
+            </div>
+            <div class="stat fade-up fade-up-delay-1">
+                <span class="stat-num">4+</span>
+                <span class="stat-label">Proyek Selesai</span>
+            </div>
+            <div class="stat fade-up fade-up-delay-2">
+                <span class="stat-num">3+</span>
+                <span class="stat-label">Klien Puas</span>
+            </div>
+            <div class="stat fade-up fade-up-delay-3">
+                <span class="stat-num">∞</span>
+                <span class="stat-label">Kopi Diminum</span>
+            </div>
+        </div>
+
+        <!-- ABOUT -->
+        <section id="about">
+            <div class="inner">
+                <div class="about-grid">
+                    <div class="about-image-wrap fade-up">
+                        <div class="about-image-box">
+                            <img src="images/profile.jpg" alt="Fahru Zidan" class="about-profile-img" loading="lazy"
+                                decoding="async">
+                        </div>
+                        <div class="about-accent-line"></div>
+                        <div class="about-tag-float">Based in Bogor</div>
+                    </div>
+                    <div class="about-text">
+                        <div class="section-header" style="margin-bottom:2rem">
+                            <div class="section-tag">Tentang Saya</div>
+                            <h2 class="section-title">Developer yang <span>Berpikir</span> Seperti Product
+                                Manager</h2>
+                        </div>
+                        <p class="fade-up">
+                            Halo! Saya seorang <strong>Software &amp; Mobile Developer</strong> berbasis di Bogor,
+                            Indonesia dengan pengalaman 3+ tahun membangun aplikasi web dan mobile yang berdampak nyata
+                            bagi pengguna.
+                        </p>
+                        <p class="fade-up fade-up-delay-1">
+                            Saya percaya bahwa kode yang baik bukan hanya yang berjalan dengan benar, tapi juga yang
+                            <strong>mudah dibaca, dipelihara, dan diskalakan</strong>. Setiap baris kode adalah
+                            keputusan desain.
+                        </p>
+                        <p class="fade-up fade-up-delay-2">
+                            Ketika tidak sedang coding, saya mempelajari perkembangan AI, mendalami desain web, dan
+                            mengeksplorasi teknologi baru yang bisa memecahkan masalah nyata.
+                        </p>
+                        <div class="tech-stack fade-up fade-up-delay-3">
+                            <div class="tech-stack-label">Tech Stack</div>
+                            <div class="tech-chips">
+                                <span class="chip">Flutter</span>
+                                <span class="chip">Dart</span>
+                                <span class="chip">PHP</span>
+                                <span class="chip">MySQL</span>
+                                <span class="chip">JavaScript</span>
+                                <span class="chip">Node.js</span>
+                                <span class="chip">Python</span>
+                                <span class="chip">TensorFlow Lite</span>
+                                <span class="chip">REST API</span>
+                                <span class="chip">Git</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills">
+            <div class="inner">
+                <div class="section-header fade-up">
+                    <div class="section-tag">Keahlian</div>
+                    <h2 class="section-title">Apa yang Bisa Saya <span>Lakukan</span></h2>
+                </div>
+                <div class="skills-grid">
+
+                    <!-- Languages -->
+                    <div class="skill-card fade-up">
+                        <div class="skill-icon">💬</div>
+                        <h3>Languages</h3>
+                        <p>Bahasa pemrograman yang saya kuasai untuk membangun berbagai jenis aplikasi dari mobile
+                            hingga web.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag-pill">Dart</span>
+                            <span class="skill-tag-pill">Python</span>
+                            <span class="skill-tag-pill">PHP</span>
+                            <span class="skill-tag-pill">JavaScript</span>
+                            <span class="skill-tag-pill">SQL</span>
+                        </div>
+                    </div>
+
+                    <!-- Mobile Development -->
+                    <div class="skill-card fade-up fade-up-delay-1">
+                        <div class="skill-icon">📱</div>
+                        <h3>Mobile Development</h3>
+                        <p>Pengembangan aplikasi mobile native dan cross-platform yang mulus, cepat, dan berperforma
+                            tinggi.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag-pill">Flutter</span>
+                            <span class="skill-tag-pill">Android</span>
+                            <span class="skill-tag-pill">SQLite</span>
+                            <span class="skill-tag-pill">Hive</span>
+                            <span class="skill-tag-pill">REST API</span>
+                        </div>
+                    </div>
+
+                    <!-- Machine Learning -->
+                    <div class="skill-card fade-up fade-up-delay-2">
+                        <div class="skill-icon">🤖</div>
+                        <h3>Machine Learning</h3>
+                        <p>Membangun model deep learning untuk klasifikasi gambar, regresi, dan deployment ke edge
+                            device.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag-pill">TensorFlow</span>
+                            <span class="skill-tag-pill">CNN</span>
+                            <span class="skill-tag-pill">MLP</span>
+                            <span class="skill-tag-pill">Image Classification</span>
+                            <span class="skill-tag-pill">Regression</span>
+                            <span class="skill-tag-pill">TensorFlow Lite</span>
+                        </div>
+                    </div>
+
+                    <!-- Web Development -->
+                    <div class="skill-card fade-up">
+                        <div class="skill-icon">🌐</div>
+                        <h3>Web Development</h3>
+                        <p>Membangun website dan aplikasi web full-stack yang responsif, fungsional, dan mudah
+                            digunakan.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag-pill">HTML</span>
+                            <span class="skill-tag-pill">CSS</span>
+                            <span class="skill-tag-pill">JavaScript</span>
+                            <span class="skill-tag-pill">PHP</span>
+                            <span class="skill-tag-pill">MySQL</span>
+                        </div>
+                    </div>
+
+                    <!-- Backend & Database -->
+                    <div class="skill-card fade-up fade-up-delay-1">
+                        <div class="skill-icon">🗄️</div>
+                        <h3>Backend &amp; Database</h3>
+                        <p>Merancang arsitektur server, skema database relasional, autentikasi, serta integrasi API &amp;
+                            pembayaran.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag-pill">Node.js</span>
+                            <span class="skill-tag-pill">PHP</span>
+                            <span class="skill-tag-pill">MySQL</span>
+                            <span class="skill-tag-pill">SQLite</span>
+                            <span class="skill-tag-pill">Midtrans</span>
+                            <span class="skill-tag-pill">Dompdf</span>
+                        </div>
+                    </div>
+
+                    <!-- Tools -->
+                    <div class="skill-card fade-up fade-up-delay-2">
+                        <div class="skill-icon">🛠️</div>
+                        <h3>Tools</h3>
+                        <p>Perkakas pengembangan modern yang mendukung produktivitas, kolaborasi, dan kualitas kode.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag-pill">Git &amp; GitHub</span>
+                            <span class="skill-tag-pill">Android Studio</span>
+                            <span class="skill-tag-pill">VS Code</span>
+                            <span class="skill-tag-pill">Laragon</span>
+                            <span class="skill-tag-pill">Antigravity</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects">
+            <div class="inner">
+                <div class="section-header fade-up">
+                    <div class="section-tag">Portofolio</div>
+                    <h2 class="section-title">Proyek <span>Terpilih</span></h2>
+                </div>
+                <div class="projects-grid">
+
+                    <!-- 01 — Rental Mobil -->
+                    <article class="project-card project-card--featured fade-up" data-project="rental"
+                        data-title="Rental Mobil Online" data-category="Full-Stack Web App" data-year="2024"
+                        data-desc="Aplikasi rental mobil dengan alur lengkap dari katalog unit, pemesanan, pembayaran, hingga laporan. Dibangun dengan PHP dan MySQL, integrasi Midtrans Snap untuk pembayaran online, dan Dompdf untuk menghasilkan invoice serta laporan transaksi dalam bentuk PDF."
+                        data-features="Dashboard admin dengan ringkasan total mobil, transaksi, dan user|Katalog unit dengan filter merek, transmisi, dan bahan bakar|Alur sewa: pilih mobil, tentukan durasi, isi data penyewa|Pembayaran via Midtrans Snap dengan dukungan unggah bukti transfer|Invoice PDF otomatis untuk setiap transaksi|Panel admin: kelola mobil, transaksi, pengguna, dan laporan PDF|Profil pengguna lengkap dengan unggah foto KTP dan SIM">
+                        <div class="project-visual project-visual--dashboard">
+                            <img src="images/projects/rental-dashboard.svg"
+                                alt="Dashboard Admin Rental Mobil Online" loading="lazy" decoding="async">
+                            <span class="project-badge">Dashboard · PHP · Midtrans</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-num">01 — Featured</div>
+                            <h3 class="project-title">Rental Mobil Online</h3>
+                            <p class="project-desc">Aplikasi sewa mobil lengkap dengan dashboard admin, katalog unit,
+                                alur booking, pembayaran via Midtrans Snap, serta invoice PDF otomatis untuk transaksi
+                                dan laporan.</p>
+                            <ul class="project-features">
+                                <li>Dashboard admin: total mobil, transaksi, user &amp; status unit</li>
+                                <li>Katalog unit dengan filter merek, transmisi, dan bahan bakar</li>
+                                <li>Pembayaran Midtrans Snap + unggah bukti transfer</li>
+                                <li>Invoice &amp; laporan transaksi PDF (Dompdf)</li>
+                                <li>Profil pengguna dengan unggah KTP &amp; SIM</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span class="project-tag">PHP</span>
+                                <span class="project-tag">MySQL</span>
+                                <span class="project-tag">Midtrans Snap</span>
+                                <span class="project-tag">Dompdf</span>
+                                <span class="project-tag">JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a class="project-link" href="Projek/rental_mobil/landing.php" target="_blank"
+                                    rel="noopener noreferrer">Live Demo →</a>
+                                <button type="button" class="project-link project-link--btn"
+                                    data-modal-open="rental">Detail</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 02 — Perpustakaan -->
+                    <article class="project-card project-card--featured fade-up" data-project="perpustakaan"
+                        data-title="Sistem Manajemen Perpustakaan" data-category="Full-Stack Web App" data-year="2025"
+                        data-desc="Aplikasi peminjaman buku dengan tiga tingkat akses: admin, owner, dan member. Admin mengelola data buku dan member, owner memantau statistik seluruh aktivitas peminjaman di dashboard khusus, sedangkan member memakai portal untuk melihat dan meminjam buku."
+                        data-features="Autentikasi dengan password hashing bcrypt dan pembatasan akses per role|Dashboard owner: statistik total buku, member, peminjaman aktif dan selesai|Dashboard admin: kelola buku, kelola member, dan data peminjaman|Katalog buku dengan fitur pencarian dan rekomendasi otomatis|Transaksi peminjaman dan pengembalian buku dengan pencatatan stok|Portal member: riwayat peminjaman dan status buku yang sedang dipinjam">
+                        <div class="project-visual project-visual--dashboard">
+                            <img src="images/projects/perpus-dashboard.svg"
+                                alt="Dashboard Owner dan Admin Sistem Manajemen Perpustakaan" loading="lazy"
+                                decoding="async">
+                            <span class="project-badge">Dashboard · PHP · 3 Role</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-num">02 — Featured</div>
+                            <h3 class="project-title">Sistem Manajemen Perpustakaan</h3>
+                            <p class="project-desc">Aplikasi peminjaman buku dengan tiga tingkat akses — admin,
+                                owner, dan member. Mencakup katalog &amp; rekomendasi buku, transaksi peminjaman,
+                                serta dashboard statistik untuk pemilik perpustakaan.</p>
+                            <ul class="project-features">
+                                <li>Dashboard owner: statistik peminjaman aktif &amp; selesai</li>
+                                <li>Dashboard admin: kelola buku, kelola member</li>
+                                <li>Katalog buku dengan pencarian &amp; rekomendasi otomatis</li>
+                                <li>Transaksi peminjaman dan pengembalian buku</li>
+                                <li>Portal member: riwayat dan status peminjaman</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span class="project-tag">PHP</span>
+                                <span class="project-tag">MySQL</span>
+                                <span class="project-tag">Bcrypt Auth</span>
+                                <span class="project-tag">Role Access</span>
+                            </div>
+                            <div class="project-links">
+                                <a class="project-link" href="Projek/Perpustakaan/index.php" target="_blank"
+                                    rel="noopener noreferrer">Live Demo →</a>
+                                <button type="button" class="project-link project-link--btn"
+                                    data-modal-open="perpustakaan">Detail</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 03 — Monitoring Kolam Ikan -->
+                    <article class="project-card fade-up" data-project="kolam"
+                        data-title="Monitoring Kolam Ikan &amp; Prediksi Pertumbuhan"
+                        data-category="Mobile App · Machine Learning" data-year="2024"
+                        data-desc="Aplikasi mobile untuk memantau kualitas air kolam ikan dan memprediksi pertumbuhan ikan menggunakan model deep learning. Model TensorFlow Lite dijalankan langsung di perangkat agar prediksi tetap tersedia tanpa koneksi internet."
+                        data-features="Dashboard mobile monitoring real-time kualitas air dan kondisi kolam|Prediksi pertumbuhan ikan berbasis model CNN|Inferensi on-device dengan TensorFlow Lite|Penyimpanan data lokal menggunakan SQLite|Antarmuka mobile cross-platform dengan Flutter">
+                        <div class="project-visual project-visual--dashboard">
+                            <img src="images/projects/kolam-preview.svg"
+                                alt="Dashboard aplikasi mobile monitoring kolam ikan" loading="lazy" decoding="async">
+                            <span class="project-badge">Dashboard · Flutter · TFLite</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-num">03</div>
+                            <h3 class="project-title">Monitoring Kolam Ikan &amp; Prediksi Pertumbuhan</h3>
+                            <p class="project-desc">Aplikasi mobile untuk memantau kualitas air kolam ikan dan
+                                memprediksi pertumbuhan ikan menggunakan model deep learning yang dijalankan
+                                on-device.</p>
+                            <ul class="project-features">
+                                <li>Dashboard kualitas air dan kurva pertumbuhan ikan</li>
+                                <li>Prediksi pertumbuhan ikan berbasis CNN</li>
+                                <li>Model TensorFlow Lite untuk inferensi on-device</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span class="project-tag">Flutter</span>
+                                <span class="project-tag">Dart</span>
+                                <span class="project-tag">TensorFlow Lite</span>
+                                <span class="project-tag">SQLite</span>
+                            </div>
+                            <div class="project-links">
+                                <button type="button" class="project-link project-link--btn"
+                                    data-modal-open="kolam">Detail</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 04 — Sistem Manajemen Inventori -->
+                    <article class="project-card fade-up" data-project="inventory"
+                        data-title="Sistem Manajemen Inventori (SMS)" data-category="Full-Stack Web App"
+                        data-year="2025"
+                        data-desc="Aplikasi manajemen stok dan inventori berbasis web yang dibangun dengan PHP, MySQL, dan AdminLTE. Mencakup dashboard ringkasan transaksi, peringatan otomatis stok menipis, alur barang masuk (Purchase Order &amp; Receiving), persetujuan manager, data retur, penjualan, hingga manajemen supplier dan hak akses pengguna."
+                        data-features="Dashboard ringkasan pemesanan, penerimaan, retur, penjualan, supplier, dan barang|Peringatan otomatis stok menipis (Low Stock Alert) langsung di dashboard|Alur Barang Masuk (Purchase Order), Penerimaan, dan Persetujuan Receive|Pencatatan Data Retur, Barang Keluar / Penjualan, dan kontrol Stok Barang|Manajemen Master Data Supplier, Data Barang, dan User Role Access">
+                        <div class="project-visual project-visual--dashboard">
+                            <img src="images/projects/inventory-preview.svg"
+                                alt="Dashboard AdminLTE Sistem Manajemen Inventori" loading="lazy" decoding="async">
+                            <span class="project-badge">Dashboard · PHP · AdminLTE</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-num">04</div>
+                            <h3 class="project-title">Sistem Manajemen Inventori (SMS)</h3>
+                            <p class="project-desc">Aplikasi manajemen inventori &amp; stok real-time dengan dashboard
+                                AdminLTE, peringatan stok menipis, alur purchase order, penerimaan barang, retur, dan
+                                penjualan.</p>
+                            <ul class="project-features">
+                                <li>Dashboard metrik transaksi &amp; alert stok menipis</li>
+                                <li>Alur Barang Masuk, Penerimaan &amp; Persetujuan Receive</li>
+                                <li>Manajemen Retur, Penjualan, Supplier &amp; Master Barang</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span class="project-tag">PHP</span>
+                                <span class="project-tag">MySQL</span>
+                                <span class="project-tag">AdminLTE</span>
+                                <span class="project-tag">Bootstrap 4</span>
+                                <span class="project-tag">jQuery</span>
+                            </div>
+                            <div class="project-links">
+                                <a class="project-link" href="Projek/Sistem%20Inventori/index.php" target="_blank"
+                                    rel="noopener noreferrer">Live Demo →</a>
+                                <button type="button" class="project-link project-link--btn"
+                                    data-modal-open="inventory">Detail</button>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section id="experience">
+            <div class="inner">
+                <div class="section-header fade-up">
+                    <div class="section-tag">Perjalanan Karir</div>
+                    <h2 class="section-title">Pengalaman</h2>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item fade-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-period">2022 — Sekarang</div>
+                        <div class="timeline-role">Junior Developer</div>
+                        <div class="timeline-company">Luminous Creation &amp; Independent Projects</div>
+                        <ul class="timeline-desc">
+                            <li>Membangun aplikasi inventory e-commerce berbasis website di Luminous Creation</li>
+                            <li>Mengembangkan aplikasi inventory stok barang untuk platform mobile</li>
+                            <li>Merancang aplikasi mobile monitoring kolam dan prediksi pertumbuhan ikan berbasis CNN</li>
+                            <li>Membangun sistem rental mobil online dengan Midtrans Snap dan invoice PDF otomatis</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact">
+            <div class="inner">
+                <div class="contact-inner">
+                    <div class="contact-left fade-up">
+                        <h2>Mari Kita <span style="color:var(--accent)">Bekerja</span> Sama</h2>
+                        <p>Punya proyek yang ingin diwujudkan? Sedang mencari developer untuk tim Anda? Atau sekadar
+                            ingin berkenalan? Saya selalu terbuka untuk diskusi.</p>
+                        <div class="contact-links">
+                            <div class="contact-item contact-item--email">
+                                <a href="mailto:Fahruzidanalmustafa312@gmail.com" class="contact-item-link">
+                                    <div class="contact-item-icon">✉️</div>
+                                    <span>Fahruzidanalmustafa312@gmail.com</span>
+                                </a>
+                                <button type="button" class="contact-copy-btn" id="copyEmailBtn"
+                                    data-email="Fahruzidanalmustafa312@gmail.com" aria-label="Salin alamat email">
+                                    Salin
+                                </button>
+                            </div>
+                            <a href="https://linkedin.com/in/Fahruzidan" target="_blank" rel="noopener noreferrer"
+                                class="contact-item">
+                                <div class="contact-item-icon">💼</div>
+                                <span>linkedin.com/in/Fahruzidan</span>
+                            </a>
+                            <a href="https://github.com/Zidan2608" target="_blank" rel="noopener noreferrer"
+                                class="contact-item">
+                                <div class="contact-item-icon">🐱</div>
+                                <span>github.com/Zidan2608</span>
+                            </a>
+                        </div>
+                    </div>
+                    <form class="contact-form fade-up fade-up-delay-1" id="contactForm" novalidate>
+                        <div class="form-group">
+                            <label for="name" class="form-label">Nama</label>
+                            <input type="text" id="name" name="name" class="form-input" placeholder="Nama lengkap Anda"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" id="email" name="email" class="form-input" placeholder="email@anda.com"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Pesan</label>
+                            <textarea id="message" name="message" class="form-textarea"
+                                placeholder="Ceritakan proyek atau kebutuhan Anda..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary btn-submit">
+                            Kirim Pesan →
+                        </button>
+                        <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-copy">© <span id="year"></span> Fahru Zidan — Cogito Ergo Sum - I Think Therefore I Am</div>
+        <div class="footer-social">
+            <a href="https://github.com/Zidan2608" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://linkedin.com/in/Fahruzidan" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://instagram.com/fhr_zidan2608" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </div>
+    </footer>
+
+    <!-- PROJECT DETAIL MODAL -->
+    <div class="project-modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+        <div class="project-modal-backdrop" data-modal-close></div>
+        <div class="project-modal-panel" role="document">
+            <button type="button" class="project-modal-close" data-modal-close aria-label="Tutup detail proyek">×
+            </button>
+            <div class="project-modal-head">
+                <span class="project-modal-category" id="modalCategory"></span>
+                <h3 id="modalTitle"></h3>
+                <span class="project-modal-year" id="modalYear"></span>
+            </div>
+            <div class="project-modal-preview" id="modalPreview"></div>
+            <p class="project-modal-desc" id="modalDesc"></p>
+            <h4 class="project-modal-subhead">Fitur Utama</h4>
+            <ul class="project-modal-features" id="modalFeatures"></ul>
+            <h4 class="project-modal-subhead">Tech Stack</h4>
+            <div class="project-modal-tags" id="modalTags"></div>
+            <div class="project-modal-actions" id="modalActions"></div>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <!-- Theme Toggle -->
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+        <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

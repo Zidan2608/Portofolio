@@ -1,0 +1,30 @@
+# Environment & secret files
+.env
+.env.*
+!.env.example
+*.local.php
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets*.json
+
+# AI / Editor / IDE / Vault configs (contains local API keys & workspace state)
+.claude/
+**/.claude/
+.obsidian/
+**/.obsidian/
+.agents/
+**/.agents/
+.vscode/
+.idea/
+
+# Database backups & logs
+*.log
+*.tmp
+*_backup_*.sql
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini

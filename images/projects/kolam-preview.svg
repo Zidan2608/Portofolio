@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-label="Dashboard Aplikasi Mobile Monitoring Kolam Ikan dan Prediksi CNN">
+  <defs>
+    <linearGradient id="kl-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b2232"/>
+      <stop offset="100%" stop-color="#11384f"/>
+    </linearGradient>
+    <linearGradient id="kl-water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="kl-bar" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#7c6af7"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="480" fill="url(#kl-bg)"/>
+
+  <!-- Phone Frame -->
+  <rect x="200" y="24" width="240" height="432" rx="28" fill="#07090e" stroke="rgba(56,189,248,0.5)" stroke-width="2"/>
+  <rect x="212" y="36" width="216" height="408" rx="20" fill="#0d1822"/>
+
+  <!-- Status Bar / Notch -->
+  <rect x="280" y="42" width="80" height="12" rx="6" fill="#07090e"/>
+  <circle cx="348" cy="48" r="2.5" fill="#38bdf8"/>
+
+  <!-- App Header -->
+  <text x="228" y="80" fill="#f0f9ff" font-family="sans-serif" font-weight="700" font-size="13">Kolam #01 · Lele</text>
+  <text x="228" y="95" fill="#7dd3fc" font-family="monospace" font-size="9">SQLite · Offline Ready</text>
+  <rect x="358" y="68" width="54" height="20" rx="10" fill="rgba(48,209,88,0.18)" stroke="rgba(48,209,88,0.45)"/>
+  <text x="385" y="81" text-anchor="middle" fill="#4ade80" font-family="sans-serif" font-weight="700" font-size="9">Optimal</text>
+
+  <!-- Pond Quality Card -->
+  <rect x="228" y="108" width="184" height="92" rx="12" fill="url(#kl-water)" stroke="rgba(56,189,248,0.45)"/>
+  <path d="M228 164 q46 -18 92 0 t92 0 v36 h-184 z" fill="#0ea5e9" fill-opacity="0.3"/>
+  <text x="240" y="128" fill="#e0f2fe" font-family="sans-serif" font-weight="700" font-size="10">Kualitas Air Real-Time</text>
+  <text x="240" y="152" fill="#ffffff" font-family="sans-serif" font-weight="800" font-size="18">28.4°C</text>
+  <text x="318" y="152" fill="#e0f2fe" font-family="sans-serif" font-weight="700" font-size="13">pH 7.2</text>
+  <text x="240" y="186" fill="#bae6fd" font-family="monospace" font-size="9.5">DO: 6.4 mg/L · Amonia: Aman</text>
+
+  <!-- Stat Cards -->
+  <rect x="228" y="212" width="88" height="62" rx="10" fill="#152432" stroke="rgba(124,106,247,0.45)"/>
+  <text x="238" y="230" fill="#94a3b8" font-family="sans-serif" font-size="9">Bobot Rata-rata</text>
+  <text x="238" y="256" fill="#38bdf8" font-family="sans-serif" font-weight="800" font-size="17">142 g</text>
+
+  <rect x="324" y="212" width="88" height="62" rx="10" fill="#152432" stroke="rgba(192,132,252,0.45)"/>
+  <text x="334" y="230" fill="#94a3b8" font-family="sans-serif" font-size="9">Populasi Ikan</text>
+  <text x="334" y="256" fill="#c084fc" font-family="sans-serif" font-weight="800" font-size="17">1.250</text>
+
+  <!-- Growth Chart -->
+  <rect x="228" y="286" width="184" height="114" rx="12" fill="#152432" stroke="rgba(56,189,248,0.28)"/>
+  <text x="240" y="305" fill="#e2e8f0" font-family="sans-serif" font-weight="700" font-size="10">Kurva Pertumbuhan (Minggu)</text>
+  <rect x="244" y="360" width="14" height="24" rx="3" fill="url(#kl-bar)"/>
+  <rect x="268" y="350" width="14" height="34" rx="3" fill="url(#kl-bar)"/>
+  <rect x="292" y="338" width="14" height="46" rx="3" fill="url(#kl-bar)"/>
+  <rect x="316" y="328" width="14" height="56" rx="3" fill="url(#kl-bar)"/>
+  <rect x="340" y="318" width="14" height="66" rx="3" fill="url(#kl-bar)"/>
+  <rect x="364" y="310" width="14" height="74" rx="3" fill="#4ade80"/>
+  <text x="247" y="394" fill="#94a3b8" font-family="monospace" font-size="7.5">M1</text>
+  <text x="271" y="394" fill="#94a3b8" font-family="monospace" font-size="7.5">M2</text>
+  <text x="295" y="394" fill="#94a3b8" font-family="monospace" font-size="7.5">M3</text>
+  <text x="319" y="394" fill="#94a3b8" font-family="monospace" font-size="7.5">M4</text>
+  <text x="343" y="394" fill="#94a3b8" font-family="monospace" font-size="7.5">M5</text>
+  <text x="367" y="394" fill="#4ade80" font-family="monospace" font-size="7.5">M6</text>
+
+  <!-- Bottom Nav Hint -->
+  <rect x="275" y="424" width="90" height="4" rx="2" fill="#334155"/>
+
+  <!-- Floating Left TFLite Card -->
+  <rect x="24" y="96" width="154" height="86" rx="12" fill="rgba(10,14,22,0.92)" stroke="rgba(192,132,252,0.55)" stroke-width="1.2"/>
+  <text x="38" y="120" fill="#c084fc" font-family="monospace" font-weight="700" font-size="9.5">TENSORFLOW LITE</text>
+  <text x="38" y="146" fill="#f8fafc" font-family="sans-serif" font-weight="800" font-size="20">94.8%</text>
+  <text x="38" y="166" fill="#94a3b8" font-family="sans-serif" font-size="10">Inferensi On-Device</text>
+
+  <!-- Floating Right CNN Prediction Card -->
+  <rect x="462" y="280" width="154" height="90" rx="12" fill="rgba(10,14,22,0.92)" stroke="rgba(56,189,248,0.55)" stroke-width="1.2"/>
+  <text x="476" y="304" fill="#38bdf8" font-family="monospace" font-weight="700" font-size="9.5">PREDIKSI CNN</text>
+  <text x="476" y="330" fill="#4ade80" font-family="sans-serif" font-weight="800" font-size="19">+14.2%</text>
+  <text x="476" y="352" fill="#94a3b8" font-family="sans-serif" font-size="10">Estimasi Panen: 18 Hari</text>
+</svg>
